@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rewiredrealities.com/sitemap.xml
